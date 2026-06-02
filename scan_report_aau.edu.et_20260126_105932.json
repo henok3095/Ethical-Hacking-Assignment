@@ -1,0 +1,132 @@
+{
+  "target": "aau.edu.et",
+  "scan_time": "2026-01-26T10:59:32.109296",
+  "open_ports": [
+    {
+      "port": 22,
+      "state": "open",
+      "service": "SSH"
+    },
+    {
+      "port": 80,
+      "state": "open",
+      "service": "HTTP"
+    },
+    {
+      "port": 443,
+      "state": "open",
+      "service": "HTTPS"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "type": "Missing Security Headers",
+      "severity": "Medium",
+      "description": "Missing security headers: X-Frame-Options, X-Content-Type-Options, X-XSS-Protection, Strict-Transport-Security, Content-Security-Policy",
+      "port": 80
+    },
+    {
+      "type": "Server Information Disclosure",
+      "severity": "Low",
+      "description": "Server header reveals: nginx",
+      "port": 80
+    }
+  ],
+  "directories": [
+    {
+      "path": "/admin",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/administrator",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/login",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/wp-admin",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/phpmyadmin",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/backup",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/docs",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/config",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/uploads",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/dev",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/test",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/api",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/files",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/js",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/sitemap.xml",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/css",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/robots.txt",
+      "status_code": 301,
+      "size": 162
+    },
+    {
+      "path": "/images",
+      "status_code": 301,
+      "size": 162
+    }
+  ],
+  "summary": {
+    "total_ports": 3,
+    "total_vulns": 2,
+    "total_dirs": 18
+  }
+}

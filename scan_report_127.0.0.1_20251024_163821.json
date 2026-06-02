@@ -1,0 +1,30 @@
+{
+  "target": "127.0.0.1",
+  "scan_time": "2025-10-24T16:38:21.263423",
+  "open_ports": [
+    {
+      "port": 80,
+      "state": "open",
+      "service": "HTTP"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "type": "Test Vuln",
+      "severity": "Low",
+      "description": "Test"
+    }
+  ],
+  "directories": [
+    {
+      "path": "/admin",
+      "status_code": 200,
+      "size": 100
+    }
+  ],
+  "summary": {
+    "total_ports": 1,
+    "total_vulns": 1,
+    "total_dirs": 1
+  }
+}

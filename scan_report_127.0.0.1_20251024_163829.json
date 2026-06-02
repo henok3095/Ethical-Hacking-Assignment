@@ -1,0 +1,12 @@
+{
+  "target": "127.0.0.1",
+  "scan_time": "2025-10-24T16:38:29.853112",
+  "open_ports": [],
+  "vulnerabilities": [],
+  "directories": [],
+  "summary": {
+    "total_ports": 0,
+    "total_vulns": 0,
+    "total_dirs": 0
+  }
+}

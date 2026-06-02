@@ -1,0 +1,92 @@
+{
+  "target": "192.168.1.1",
+  "scan_time": "2026-01-20T12:30:01.623473",
+  "open_ports": [
+    {
+      "port": 25,
+      "state": "open",
+      "service": "SMTP"
+    },
+    {
+      "port": 53,
+      "state": "open",
+      "service": "DNS"
+    },
+    {
+      "port": 80,
+      "state": "open",
+      "service": "HTTP"
+    },
+    {
+      "port": 110,
+      "state": "open",
+      "service": "POP3"
+    },
+    {
+      "port": 119,
+      "state": "open",
+      "service": "Unknown"
+    },
+    {
+      "port": 143,
+      "state": "open",
+      "service": "IMAP"
+    },
+    {
+      "port": 443,
+      "state": "open",
+      "service": "HTTPS"
+    },
+    {
+      "port": 465,
+      "state": "open",
+      "service": "Unknown"
+    },
+    {
+      "port": 563,
+      "state": "open",
+      "service": "Unknown"
+    },
+    {
+      "port": 587,
+      "state": "open",
+      "service": "Unknown"
+    },
+    {
+      "port": 993,
+      "state": "open",
+      "service": "IMAPS"
+    },
+    {
+      "port": 995,
+      "state": "open",
+      "service": "POP3S"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "type": "Missing Security Headers",
+      "severity": "Medium",
+      "description": "Missing security headers: Strict-Transport-Security",
+      "port": 80
+    },
+    {
+      "type": "Server Information Disclosure",
+      "severity": "Low",
+      "description": "Server header reveals: ",
+      "port": 80
+    }
+  ],
+  "directories": [
+    {
+      "path": "/sitemap.xml",
+      "status_code": 200,
+      "size": 203
+    }
+  ],
+  "summary": {
+    "total_ports": 12,
+    "total_vulns": 2,
+    "total_dirs": 1
+  }
+}

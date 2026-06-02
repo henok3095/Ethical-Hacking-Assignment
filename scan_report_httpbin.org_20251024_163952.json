@@ -1,0 +1,38 @@
+{
+  "target": "httpbin.org",
+  "scan_time": "2025-10-24T16:39:52.511145",
+  "open_ports": [
+    {
+      "port": 110,
+      "state": "open",
+      "service": "POP3"
+    },
+    {
+      "port": 119,
+      "state": "open",
+      "service": "Unknown"
+    },
+    {
+      "port": 80,
+      "state": "open",
+      "service": "HTTP"
+    },
+    {
+      "port": 143,
+      "state": "open",
+      "service": "IMAP"
+    },
+    {
+      "port": 443,
+      "state": "open",
+      "service": "HTTPS"
+    }
+  ],
+  "vulnerabilities": [],
+  "directories": [],
+  "summary": {
+    "total_ports": 5,
+    "total_vulns": 0,
+    "total_dirs": 0
+  }
+}
